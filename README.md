@@ -39,4 +39,30 @@ Build a system that recommends anime titles similar to a selected anime based on
   - Rating
   - Number of episodes
   - Popularity metrics
+  ## 🔢 Dataset Details
+
+The dataset used in this project is **large and feature-rich**, closely resembling real-world production datasets.
+
+- **Total Records:** 24,986 anime entries  
+- **Total Columns:** 36+ metadata attributes per anime  
+
+### Key Columns Included
+
+- `anime_id`
+- `title`, `title_english`, `title_japanese`, `title_synonyms`
+- `type`, `status`, `source`
+- `score`, `scored_by`, `members`, `favorites`
+- `episodes`, `episode_duration`, `total_duration`
+- `start_date`, `end_date`, `real_start_date`, `real_end_date`
+- `start_year`, `start_season`
+- `broadcast_day`, `broadcast_time`
+- `rating`, `sfw`, `approved`
+- `genres`, `themes`, `demographics`
+- `studios`, `producers`, `licensors`
+- `synopsis`, `background`
+- `main_picture`, `trailer_url`, `url`
+- `created_at`, `updated_at`
+
+This diversity of attributes allowed for **meaningful feature engineering** and helped simulate the complexity typically seen in **industry-scale recommendation systems**.
+
 
